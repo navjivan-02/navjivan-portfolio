@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background -->
+  <rect width="64" height="64" rx="14" fill="#4f8ef7"/>
+  <!-- Bold N -->
+  <text
+    x="50%"
+    y="50%"
+    dominant-baseline="central"
+    text-anchor="middle"
+    font-family="Arial Black, sans-serif"
+    font-size="38"
+    font-weight="900"
+    fill="#ffffff"
+    letter-spacing="-1"
+  >N</text>
+  <!-- Small blue dot accent bottom-right -->
+  <circle cx="48" cy="48" r="5" fill="#06080f" opacity="0.4"/>
+</svg>
